@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Thống Quản Lý Ký Túc Xá Sinh Viên - KTX Manager",
+  "description": "Phần mềm quản lý ký túc xá sinh viên toàn diện: quản lý phòng & xếp giường, hồ sơ sinh viên nội trú, hợp đồng lưu trú, hóa đơn thu phí điện nước, xử lý vi phạm nội quy, báo cáo thống kê và thông báo tự động đa kênh Zalo OA/Email/In-app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
